@@ -150,6 +150,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	65	|	Kompass	|	[ Fast, native Kubernetes desktop app for macOS, built in Rust: live resources and CRDs, pod CPU/memory sparklines, logs with filters, exec, editable YAML, port forwarding and multi-cluster, with a UI that never blocks on the API ](https://github.com/erango/kompass)	|	![Github Stars](https://img.shields.io/github/stars/erango/kompass)	|
 | 66 | Kubernetes Deprecated API Checker | [ Browser-based checker: paste manifests or Helm output and see which API versions are removed in a target Kubernetes version. Runs client-side, free ](https://www.oreonit.com/deprecated-api-checker-for-kubernetes/) | - |
 | 67 | Kithscope | [Native Kubernetes desktop client with live resource views, searchable Pod logs and server-side dry-run diffs before applying changes](https://github.com/zchen654/kithscope) | ![Github Stars](https://img.shields.io/github/stars/zchen654/kithscope) |
+| 68 | EnvMap | [ Self-hosted web UI over many clusters at once: pods, events, logs, a kubectl console, GitOps values edited through Git, an MCP server for AI clients, and a privileged access manager with recorded sessions. Apache-2.0 ](https://github.com/ammar-hassoun/envmap) | ![Github Stars](https://img.shields.io/github/stars/ammar-hassoun/envmap) |
 
 
 ## Cluster with Core CLI tools						
