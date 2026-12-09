@@ -468,6 +468,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	16	|	Chartsec  	|	[	Helm Chart security scanner](https://github.com/banzaicloud/chartsec)	|	![Github Stars](https://img.shields.io/github/stars/banzaicloud/chartsec)	|
 |	17	|	kubestriker  	|	[	Security Auditing tool](https://github.com/vchinnipilli/kubestriker)	|	![Github Stars](https://img.shields.io/github/stars/vchinnipilli/kubestriker)	|
 |	18	|	Datree  	|	[	CLI tool to prevent K8s misconfigurations by ensuring that manifests and Helm charts follow best practices as well as your organization’s policies](https://github.com/datreeio/datree)	|	![Github Stars](https://img.shields.io/github/stars/datreeio/datree)	|
+| 19 | k8s-guardian | [ Kubernetes guardrails that know your cluster: check and safely fix manifests, Helm charts and Kustomize, check cluster fit, and enforce the same rules as ValidatingAdmissionPolicy or Kyverno. CLI, kubectl plugin, GitHub Action, MCP server ](https://github.com/andronaft/k8s-guardian) | ![Github Stars](https://img.shields.io/github/stars/andronaft/k8s-guardian) |
 |	19	|	Krane  	|	[	Kubernetes RBAC static Analysis & visualisation tool](https://github.com/appvia/krane)	|	![Github Stars](https://img.shields.io/github/stars/appvia/krane)	|
 |	20	|	Falco  	|	[	The Falco Project - Cloud-Native runtime security](https://falco.org/)	|	-	|
 |	21	|	Clair  	|	[	Vulnerability Static Analysis for Containers](https://github.com/quay/clair)	|	![Github Stars](https://img.shields.io/github/stars/quay/clair)	|
@@ -749,6 +750,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 16 | Kubexer Kubernetes IDE | [Desktop Kubernetes IDE with a built-in bring-your-own-key AI assistant that uses native LLM tool-calling to inspect and — with confirmation — act on cluster resources](https://kubexer.com) | - |
 | 17 | Aurora | [ Open-source AI agent that investigates Kubernetes and cloud incidents and returns a root-cause analysis ](https://github.com/Arvo-AI/aurora) | ![Github Stars](https://img.shields.io/github/stars/Arvo-AI/aurora) |
 | 18 | Akmatori | [ Self-hosted AIOps platform that investigates alerts with LLM agents through Kubernetes, SSH and monitoring tools and puts risky remediation actions behind human approval ](https://github.com/akmatori/akmatori) | ![Github Stars](https://img.shields.io/github/stars/akmatori/akmatori) |
+| 19 | kube-belay | [ Local proxy that previews what an AI agent's kubectl or helm write would break: dry-runs it on the API server, explains the diff and waits for your yes ](https://github.com/andronaft/kube-belay) | ![Github Stars](https://img.shields.io/github/stars/andronaft/kube-belay) |
 
 ## Caching
 
