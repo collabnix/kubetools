@@ -152,6 +152,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 67 | Kithscope | [Native Kubernetes desktop client with live resource views, searchable Pod logs and server-side dry-run diffs before applying changes](https://github.com/zchen654/kithscope) | ![Github Stars](https://img.shields.io/github/stars/zchen654/kithscope) |
 | 68 | EnvMap | [ Self-hosted web UI over many clusters at once: pods, events, logs, a kubectl console, GitOps values edited through Git, an MCP server for AI clients, and a privileged access manager with recorded sessions. Apache-2.0 ](https://github.com/ammar-hassoun/envmap) | ![Github Stars](https://img.shields.io/github/stars/ammar-hassoun/envmap) |
 | 69 | VorPilot | [ kubectl, but with hands: a keyboard-driven Kubernetes client for macOS, Windows and Linux. The server edition: one install in a management cluster brings all your workload clusters into one web UI behind your OIDC single sign-on ](https://github.com/vortilis/vorpilot) | ![Github Stars](https://img.shields.io/github/stars/vortilis/vorpilot) |
+| 70 | Qubit | [ Native Kubernetes and SSH desktop app for macOS, Windows and Linux, built in Rust with GPUI: 27 resource views, Helm releases and CRDs, live logs and exec into any container, plus SSH hosts, keys, SFTP and port forwarding in the same window ](https://usequbit.app) | ![Github Stars](https://img.shields.io/github/stars/loopyreviews/qubit) |
 
 
 ## Cluster with Core CLI tools						
