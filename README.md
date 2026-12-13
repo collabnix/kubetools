@@ -604,6 +604,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	25	|	Karpor  	|	[	Intelligence for Kubernetes - world's most promising Kubernetes Visualization Tool for Developer and Platform Engineering teams ](https://github.com/KusionStack/karpor)	|	![Github Stars](https://img.shields.io/github/stars/KusionStack/karpor)	|
 |	26	|	DeepFlow  	|	[	eBPF Observability - Distributed Tracing and Profiling for Kubernetes ](https://github.com/deepflowio/deepflow)	|	![Github Stars](https://img.shields.io/github/stars/deepflowio/deepflow)	|
 |	27	|	Alaz  	|	[	Advanced eBPF Agent for Kubernetes Observability - monitor K8s service interactions and performance metrics ](https://github.com/getanteon/alaz)	|	![Github Stars](https://img.shields.io/github/stars/getanteon/alaz)	|
+|	28	|	Monoscope  	|	[	Open-source, OpenTelemetry-native observability for logs, traces, metrics and API payloads, deployable on Kubernetes, with an AI SRE that investigates errors ](https://github.com/monoscope-tech/monoscope)	|	![Github Stars](https://img.shields.io/github/stars/monoscope-tech/monoscope)	|
 
 
 ## Machine Learning/Deep Learning						
