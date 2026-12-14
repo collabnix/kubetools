@@ -646,6 +646,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	8	|	Kubicorn  	|	[   Create, manage, snapshot, and scale Kubernetes infrastructure in the public cloud](https://github.com/kubicorn/kubicorn)	|	![Github Stars](https://img.shields.io/github/stars/kubicorn/kubicorn)	|
 |	9	|	eksdemo  	|	[ The easy button for learning, testing and demoing Amazon EKS  ](https://github.com/awslabs/eksdemo)	|	![Github Stars](https://img.shields.io/github/stars/awslabs/eksdemo)	|
 |	10	|	Claudie   	|	[ Claudie allows users to manage Kubernetes clusters that span across multiple cloud providers and on-premise infrastructures  ](https://github.com/berops/claudie)	|	![Github Stars](https://img.shields.io/github/stars/berops/claudie)	|
+|	11	|	Kubernetes IP Calculator  	|	[ Browser-based calculator for max pods per node, addresses per node and subnet size per zone on Amazon EKS, Google GKE and Azure AKS ](https://github.com/rahulwagh/kubernetes-ip-calculator)	|	![Github Stars](https://img.shields.io/github/stars/rahulwagh/kubernetes-ip-calculator)	|
  							
 									
 ## Storage Providers						
