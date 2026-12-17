@@ -17,7 +17,7 @@ Follow the Kubetools [Twitter](https://twitter.com/kubetools) account for update
 
 Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get chance to be a part of 10,000+ DevOps enthusiasts.<br>
 
-## Top Featured Kubernetes Tools( June 2026)				
+## Top Featured Kubernetes Tools	
 				
 
 - [KubeArchInspect](https://github.com/ArmDeveloperEcosystem/kubearchinspect)
@@ -153,6 +153,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 68 | EnvMap | [ Self-hosted web UI over many clusters at once: pods, events, logs, a kubectl console, GitOps values edited through Git, an MCP server for AI clients, and a privileged access manager with recorded sessions. Apache-2.0 ](https://github.com/ammar-hassoun/envmap) | ![Github Stars](https://img.shields.io/github/stars/ammar-hassoun/envmap) |
 | 69 | VorPilot | [ kubectl, but with hands: a keyboard-driven Kubernetes client for macOS, Windows and Linux. The server edition: one install in a management cluster brings all your workload clusters into one web UI behind your OIDC single sign-on ](https://github.com/vortilis/vorpilot) | ![Github Stars](https://img.shields.io/github/stars/vortilis/vorpilot) |
 | 70 | Qubit | [ Native Kubernetes and SSH desktop app for macOS, Windows and Linux, built in Rust with GPUI: 27 resource views, Helm releases and CRDs, live logs and exec into any container, plus SSH hosts, keys, SFTP and port forwarding in the same window ](https://usequbit.app) | ![Github Stars](https://img.shields.io/github/stars/loopyreviews/qubit) |
+| 71 | KSail | [ One CLI to create Kubernetes clusters on your laptop or in the cloud and deliver workloads to them with GitOps: Vanilla, K3s, Talos, vCluster or KWOK in Docker or on cloud servers, or managed EKS, GKE and AKS, with Flux or Argo CD, SOPS secrets, offline manifest checks and an MCP server for AI assistants ](https://github.com/devantler-tech/ksail) | ![Github Stars](https://img.shields.io/github/stars/devantler-tech/ksail) |
 
 
 ## Cluster with Core CLI tools						
@@ -296,6 +297,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 21 | groot | [Read-only Kubernetes diagnostics CLI that collects pod logs, events, and API context into one .tar.gz archive for incident response and RCA](https://github.com/hrodrig/groot) | ![Github Stars](https://img.shields.io/github/stars/hrodrig/groot) |
 | 22 | k8s-dockerhub-detector | [Bash script over kubectl that lists every pod still pulling images from Docker Hub, grouped by namespace, with totals of all and of distinct Docker Hub images](https://github.com/GeiserX/k8s-dockerhub-detector) | ![Github Stars](https://img.shields.io/github/stars/GeiserX/k8s-dockerhub-detector) |
 | 23 | datadiff | [Structural diff for YAML, JSON and other config files. Set as `KUBECTL_EXTERNAL_DIFF` for `kubectl diff` or `argocd app diff`, it prints only the changed paths (`spec.replicas: 3 → 5`) and can match containers by name instead of by position](https://github.com/dimanovikov/datadiff) | ![Github Stars](https://img.shields.io/github/stars/dimanovikov/datadiff) |
+| 24 | jvm-fit | [Checks whether a JVM fits its container before it gets OOMKilled: heap plus non-heap against the memory limit, CPU limits and GC choice, probes. Works on manifests, Helm charts and Kustomize](https://github.com/andronaft/jvm-fit) | ![Github Stars](https://img.shields.io/github/stars/andronaft/jvm-fit) |
 
 
 									
@@ -504,6 +506,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	51	|	k8s-image-allowlist  	|	[ Helm chart that pins each namespace to the image repositories it may run, using a ValidatingAdmissionPolicy: no controller, webhook or CRDs ](https://github.com/wille/k8s-image-allowlist)	|	![Github Stars](https://img.shields.io/github/stars/wille/k8s-image-allowlist)	|
 |	52	|	zen-meerkat  	|	[ Threat-intelligence collector: aggregates NVD CVEs, the CISA KEV catalog and GitHub Security Advisories into deduplicated events, enriches them with EPSS exploit-probability scores, and serves them over a read-only HTTP API, MCP surface and CLI — state stored as Kubernetes CRDs, no external database ](https://github.com/zenmesh/zen-meerkat)	|	![Github Stars](https://img.shields.io/github/stars/zenmesh/zen-meerkat)	|
 | 53 | k8s-guardian | [Checks and safely fixes manifests, Helm charts and Kustomize against the live cluster (quotas, node sizes, LimitRanges, missing Secrets, removed APIs), and exports the same rules as ValidatingAdmissionPolicy or Kyverno. CLI, kubectl plugin, GitHub Action and MCP server](https://github.com/andronaft/k8s-guardian) | ![Github Stars](https://img.shields.io/github/stars/andronaft/k8s-guardian) |
+| 54 | CloudForge Kubernetes YAML Validator | [Checks manifests for removed APIs and schema errors without cluster credentials](https://cloud4ge.com/tools/kubernetes-yaml-validator) | - |
 
 
 ## Network Policies						
@@ -552,6 +555,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |      16       |	Jupyter Notebook Validator Operator      | [ Kubernetes operator for validating Jupyter notebooks in MLOps (Papermill, golden notebooks) ](https://github.com/tosin2013/jupyter-notebook-validator-operator) | ![Github Stars](https://img.shields.io/github/stars/tosin2013/jupyter-notebook-validator-operator) |
 |      17       |	Omen      | [ Lightweight Kubernetes chaos engineering operator with transparent target selection and optional manual approval ](https://github.com/k-krew/omen) | ![Github Stars](https://img.shields.io/github/stars/k-krew/omen) |
 | 18 | helm-hook-preflight | [Alpha Python CLI that flags creation-order problems in supported ServiceAccount and required Secret environment references of pre-install Jobs/Pods from rendered Helm YAML, for fresh first installs](https://github.com/ruslan-shaydullin/helm-hook-preflight) | ![Github Stars](https://img.shields.io/github/stars/ruslan-shaydullin/helm-hook-preflight) |
+| 19 | BadPod | [BadPod misbehaves on purpose, so you can test how your cluster, monitoring, and autoscaling react. It can burn CPU, eat memory, crash, fail its probes, and send telemetry.](https://github.com/PhilBoutros/badpod) | ![Github Stars](https://img.shields.io/github/stars/PhilBoutros/badpod) |
 
 
 
@@ -605,6 +609,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	25	|	Karpor  	|	[	Intelligence for Kubernetes - world's most promising Kubernetes Visualization Tool for Developer and Platform Engineering teams ](https://github.com/KusionStack/karpor)	|	![Github Stars](https://img.shields.io/github/stars/KusionStack/karpor)	|
 |	26	|	DeepFlow  	|	[	eBPF Observability - Distributed Tracing and Profiling for Kubernetes ](https://github.com/deepflowio/deepflow)	|	![Github Stars](https://img.shields.io/github/stars/deepflowio/deepflow)	|
 |	27	|	Alaz  	|	[	Advanced eBPF Agent for Kubernetes Observability - monitor K8s service interactions and performance metrics ](https://github.com/getanteon/alaz)	|	![Github Stars](https://img.shields.io/github/stars/getanteon/alaz)	|
+|	28	|	Monoscope  	|	[	Open-source, OpenTelemetry-native observability for logs, traces, metrics and API payloads, deployable on Kubernetes, with an AI SRE that investigates errors ](https://github.com/monoscope-tech/monoscope)	|	![Github Stars](https://img.shields.io/github/stars/monoscope-tech/monoscope)	|
 
 
 ## Machine Learning/Deep Learning						
@@ -647,6 +652,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	8	|	Kubicorn  	|	[   Create, manage, snapshot, and scale Kubernetes infrastructure in the public cloud](https://github.com/kubicorn/kubicorn)	|	![Github Stars](https://img.shields.io/github/stars/kubicorn/kubicorn)	|
 |	9	|	eksdemo  	|	[ The easy button for learning, testing and demoing Amazon EKS  ](https://github.com/awslabs/eksdemo)	|	![Github Stars](https://img.shields.io/github/stars/awslabs/eksdemo)	|
 |	10	|	Claudie   	|	[ Claudie allows users to manage Kubernetes clusters that span across multiple cloud providers and on-premise infrastructures  ](https://github.com/berops/claudie)	|	![Github Stars](https://img.shields.io/github/stars/berops/claudie)	|
+|	11	|	Kubernetes IP Calculator  	|	[ Browser-based calculator for max pods per node, addresses per node and subnet size per zone on Amazon EKS, Google GKE and Azure AKS ](https://github.com/rahulwagh/kubernetes-ip-calculator)	|	![Github Stars](https://img.shields.io/github/stars/rahulwagh/kubernetes-ip-calculator)	|
  							
 									
 ## Storage Providers						
@@ -753,6 +759,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 16 | Kubexer Kubernetes IDE | [Desktop Kubernetes IDE with a built-in bring-your-own-key AI assistant that uses native LLM tool-calling to inspect and — with confirmation — act on cluster resources](https://kubexer.com) | - |
 | 17 | Aurora | [ Open-source AI agent that investigates Kubernetes and cloud incidents and returns a root-cause analysis ](https://github.com/Arvo-AI/aurora) | ![Github Stars](https://img.shields.io/github/stars/Arvo-AI/aurora) |
 | 18 | Akmatori | [ Self-hosted AIOps platform that investigates alerts with LLM agents through Kubernetes, SSH and monitoring tools and puts risky remediation actions behind human approval ](https://github.com/akmatori/akmatori) | ![Github Stars](https://img.shields.io/github/stars/akmatori/akmatori) |
+| 19 | kube-belay | [Local proxy between an AI agent and the cluster: every kubectl or helm write is dry-run on the API server, explained in plain words (pods behind a Service, PVC data, RBAC) and held until you approve it in your terminal](https://github.com/andronaft/kube-belay) | ![Github Stars](https://img.shields.io/github/stars/andronaft/kube-belay) |
 
 ## Caching
 
