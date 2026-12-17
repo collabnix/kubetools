@@ -296,6 +296,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 21 | groot | [Read-only Kubernetes diagnostics CLI that collects pod logs, events, and API context into one .tar.gz archive for incident response and RCA](https://github.com/hrodrig/groot) | ![Github Stars](https://img.shields.io/github/stars/hrodrig/groot) |
 | 22 | k8s-dockerhub-detector | [Bash script over kubectl that lists every pod still pulling images from Docker Hub, grouped by namespace, with totals of all and of distinct Docker Hub images](https://github.com/GeiserX/k8s-dockerhub-detector) | ![Github Stars](https://img.shields.io/github/stars/GeiserX/k8s-dockerhub-detector) |
 | 23 | datadiff | [Structural diff for YAML, JSON and other config files. Set as `KUBECTL_EXTERNAL_DIFF` for `kubectl diff` or `argocd app diff`, it prints only the changed paths (`spec.replicas: 3 → 5`) and can match containers by name instead of by position](https://github.com/dimanovikov/datadiff) | ![Github Stars](https://img.shields.io/github/stars/dimanovikov/datadiff) |
+| 24 | jvm-fit | [Checks whether a JVM fits its container before it gets OOMKilled: heap plus non-heap against the memory limit, CPU limits and GC choice, probes. Works on manifests, Helm charts and Kustomize](https://github.com/andronaft/jvm-fit) | ![Github Stars](https://img.shields.io/github/stars/andronaft/jvm-fit) |
 
 
 									
