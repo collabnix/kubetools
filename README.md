@@ -508,6 +508,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	52	|	zen-meerkat  	|	[ Threat-intelligence collector: aggregates NVD CVEs, the CISA KEV catalog and GitHub Security Advisories into deduplicated events, enriches them with EPSS exploit-probability scores, and serves them over a read-only HTTP API, MCP surface and CLI — state stored as Kubernetes CRDs, no external database ](https://github.com/zenmesh/zen-meerkat)	|	![Github Stars](https://img.shields.io/github/stars/zenmesh/zen-meerkat)	|
 | 53 | k8s-guardian | [Checks and safely fixes manifests, Helm charts and Kustomize against the live cluster (quotas, node sizes, LimitRanges, missing Secrets, removed APIs), and exports the same rules as ValidatingAdmissionPolicy or Kyverno. CLI, kubectl plugin, GitHub Action and MCP server](https://github.com/andronaft/k8s-guardian) | ![Github Stars](https://img.shields.io/github/stars/andronaft/k8s-guardian) |
 | 54 | CloudForge Kubernetes YAML Validator | [Checks manifests for removed APIs and schema errors without cluster credentials](https://cloud4ge.com/tools/kubernetes-yaml-validator) | - |
+| 55 | YAMLer Kubernetes YAML Validator | [Checks five manifest types against versioned schemas and flags mismatched Deployment selectors in the browser](https://www.yamler.com/kubernetes-yaml-validator/) | - |
 
 
 ## Network Policies						
