@@ -509,6 +509,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 53 | k8s-guardian | [Checks and safely fixes manifests, Helm charts and Kustomize against the live cluster (quotas, node sizes, LimitRanges, missing Secrets, removed APIs), and exports the same rules as ValidatingAdmissionPolicy or Kyverno. CLI, kubectl plugin, GitHub Action and MCP server](https://github.com/andronaft/k8s-guardian) | ![Github Stars](https://img.shields.io/github/stars/andronaft/k8s-guardian) |
 | 54 | CloudForge Kubernetes YAML Validator | [Checks manifests for removed APIs and schema errors without cluster credentials](https://cloud4ge.com/tools/kubernetes-yaml-validator) | - |
 | 55 | YAMLer Kubernetes YAML Validator | [Checks five manifest types against versioned schemas and flags mismatched Deployment selectors in the browser](https://www.yamler.com/kubernetes-yaml-validator/) | - |
+| 56 | pq-doctor | [Read-only post-quantum readiness audit for Kubernetes, container images, hosts, cloud configs and TLS/SSH endpoints; checks negotiated hybrid ML-KEM, emits CycloneDX CBOM, remediation plans and signed attestations](https://github.com/fakiolinho/pq-doctor) | ![Github Stars](https://img.shields.io/github/stars/fakiolinho/pq-doctor) |
 
 
 ## Network Policies						
