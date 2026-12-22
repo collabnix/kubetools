@@ -246,6 +246,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	28	|	SolidPing	|	[ Uptime monitoring with a Kubernetes check for Deployment/ReplicaSet ready replicas ](https://github.com/fclairamb/solidping)	|	![Github Stars](https://img.shields.io/github/stars/fclairamb/solidping)	|
 | 29 | oreondev Helm charts | [ Helm charts for production Kubernetes: SLO burn-rate alerts, blackbox SLO probes, Alertmanager routing, an OpenTelemetry Collector baseline and cost and waste alerts ](https://github.com/oreondev/helm-charts) | ![Github Stars](https://img.shields.io/github/stars/oreondev/helm-charts) |
 | 30 | NoCert Sentinel | [Adds certificates from Kubernetes TLS Secrets to your NoCert inventory for expiry alerts. Requires a NoCert account.](https://github.com/nocertio/sentinel) | ![Github Stars](https://img.shields.io/github/stars/nocertio/sentinel) |
+| 31 | RealUptime agent | [Reports Kubernetes node health from a DaemonSet to RealUptime over outbound HTTPS. Requires a RealUptime account.](https://github.com/RealUptimeHQ/realuptime-agent) | ![Github Stars](https://img.shields.io/github/stars/RealUptimeHQ/realuptime-agent) |
 
 
 ## Logging and Tracing						
