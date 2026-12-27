@@ -155,7 +155,8 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 70 | Qubit | [ Native Kubernetes and SSH desktop app for macOS, Windows and Linux, built in Rust with GPUI: 27 resource views, Helm releases and CRDs, live logs and exec into any container, plus SSH hosts, keys, SFTP and port forwarding in the same window ](https://usequbit.app) | ![Github Stars](https://img.shields.io/github/stars/loopyreviews/qubit) |
 | 71 | KSail | [ One CLI to create Kubernetes clusters on your laptop or in the cloud and deliver workloads to them with GitOps: Vanilla, K3s, Talos, vCluster or KWOK in Docker or on cloud servers, or managed EKS, GKE and AKS, with Flux or Argo CD, SOPS secrets, offline manifest checks and an MCP server for AI assistants ](https://github.com/devantler-tech/ksail) | ![Github Stars](https://img.shields.io/github/stars/devantler-tech/ksail) |
 | 72 | Lynq | [Kubernetes operator that creates and updates a set of resources for each active row in a MySQL, PostgreSQL or SQLite table, and by default deletes them when the row is deactivated or removed](https://github.com/k8s-lynq/lynq) | ![Github Stars](https://img.shields.io/github/stars/k8s-lynq/lynq) |
-| 73 | rstream Operator | [Publish a ClusterIP Service through an outbound tunnel or keep it private for authenticated rstream clients. The operator manages the tunnel agent from a custom resource.](https://github.com/rstreamlabs/rstream-operator) | ![Github Stars](https://img.shields.io/github/stars/rstreamlabs/rstream-operator) |
+| 73 | Lodia | [Operator for hosted Kubernetes control planes: runs each cluster's API server, controller manager, scheduler and etcd as pods on one management cluster, from one ControlPlane object, and worker nodes anywhere join with kubeadm](https://github.com/lodia-io/lodia) | ![Github Stars](https://img.shields.io/github/stars/lodia-io/lodia) |
+| 74 | rstream Operator | [Publish a ClusterIP Service through an outbound tunnel or keep it private for authenticated rstream clients. The operator manages the tunnel agent from a custom resource.](https://github.com/rstreamlabs/rstream-operator) | ![Github Stars](https://img.shields.io/github/stars/rstreamlabs/rstream-operator) |
 
 
 ## Cluster with Core CLI tools						
@@ -249,6 +250,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 29 | oreondev Helm charts | [ Helm charts for production Kubernetes: SLO burn-rate alerts, blackbox SLO probes, Alertmanager routing, an OpenTelemetry Collector baseline and cost and waste alerts ](https://github.com/oreondev/helm-charts) | ![Github Stars](https://img.shields.io/github/stars/oreondev/helm-charts) |
 | 30 | NoCert Sentinel | [Adds certificates from Kubernetes TLS Secrets to your NoCert inventory for expiry alerts. Requires a NoCert account.](https://github.com/nocertio/sentinel) | ![Github Stars](https://img.shields.io/github/stars/nocertio/sentinel) |
 | 31 | RealUptime agent | [Reports Kubernetes node health from a DaemonSet to RealUptime over outbound HTTPS. Requires a RealUptime account.](https://github.com/RealUptimeHQ/realuptime-agent) | ![Github Stars](https://img.shields.io/github/stars/RealUptimeHQ/realuptime-agent) |
+| 32 | probectl | [Collects per-node network telemetry with an eBPF DaemonSet and displays it in a self-hosted console.](https://github.com/ctlplne/probectl) | ![Github Stars](https://img.shields.io/github/stars/ctlplne/probectl) |
 
 
 ## Logging and Tracing						
@@ -301,6 +303,8 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 22 | k8s-dockerhub-detector | [Bash script over kubectl that lists every pod still pulling images from Docker Hub, grouped by namespace, with totals of all and of distinct Docker Hub images](https://github.com/GeiserX/k8s-dockerhub-detector) | ![Github Stars](https://img.shields.io/github/stars/GeiserX/k8s-dockerhub-detector) |
 | 23 | datadiff | [Structural diff for YAML, JSON and other config files. Set as `KUBECTL_EXTERNAL_DIFF` for `kubectl diff` or `argocd app diff`, it prints only the changed paths (`spec.replicas: 3 → 5`) and can match containers by name instead of by position](https://github.com/dimanovikov/datadiff) | ![Github Stars](https://img.shields.io/github/stars/dimanovikov/datadiff) |
 | 24 | jvm-fit | [Checks whether a JVM fits its container before it gets OOMKilled: heap plus non-heap against the memory limit, CPU limits and GC choice, probes. Works on manifests, Helm charts and Kustomize](https://github.com/andronaft/jvm-fit) | ![Github Stars](https://img.shields.io/github/stars/andronaft/jvm-fit) |
+| 25 | Helm ValueTrace | [Shows which file and line set each Helm value, what it replaced, and which values the chart never uses. Preview release](https://github.com/aboodcs/helm-valuetrace) | ![Github Stars](https://img.shields.io/github/stars/aboodcs/helm-valuetrace) |
+| 26 | kubectl whatis | [kubectl plugin that lists what's wrong in a namespace or cluster and says why: pods that crash or wait, images that can't be pulled, failed probes, jobs and volumes, services without pods. Also puts a note behind each line of `kubectl get`, `describe` or `events` that needs one](https://github.com/Cole-Godfrey/whatis.nvim#in-kubectl) | ![Github Stars](https://img.shields.io/github/stars/Cole-Godfrey/whatis.nvim) |
 
 
 									
@@ -323,7 +327,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	13	|	mirrord  	|	[	Run your local process in the context of your cloud cluster](https://github.com/metalbear-co/mirrord)	|	![Github Stars](https://img.shields.io/github/stars/metalbear-co/mirrord)	|
 |	14	|	Aptakube  	|	[	A modern, lightweight and multi-cluster desktop client for Kubernetes](https://aptakube.com)	|	-	|
 |	15	|	Kubes  	|	[	Kubernetes App Deploy Tool: build docker image, compile Kubernetes YAML files, and apply them](https://github.com/boltops-tools/kubes)	|	![Github Stars](https://img.shields.io/github/stars/boltops-tools/kubes)	|
-|	16	|	Kaniko  	|	[	 Build Container Images In Kubernetes](https://github.com/GoogleContainerTools/kaniko)	|	![Github Stars](https://img.shields.io/github/stars/GoogleContainerTools/kaniko)	|
+|	16	|	Kaniko  	|	[	 Build Container Images In Kubernetes (maintained fork, the original repository is archived)](https://github.com/chainguard-forks/kaniko)	|	![Github Stars](https://img.shields.io/github/stars/chainguard-forks/kaniko)	|
 |	17	|	Python client for kuberenetes  	|	[	 Official Python client library for kubernetes](https://github.com/kubernetes-client/python)	    |	![Github Stars](https://img.shields.io/github/stars/kubernetes-client/python)	|
 |	18	|	eclipse che IDE for k8s	|	[	 The Kubernetes-Native IDE for Developer Teams](https://github.com/eclipse/che)	    |	![Github Stars](https://img.shields.io/github/stars/eclipse/che)	|
 |	19	|	Kubebuilder	|	[	SDK for building Kubernetes APIs using CRDs](https://github.com/kubernetes-sigs/kubebuilder)	    |	![Github Stars](https://img.shields.io/github/stars/kubernetes-sigs/kubebuilder)	|
@@ -392,6 +396,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |  82  |   confroll  |   [ Find workloads that won't pick up ConfigMap/Secret changes (env, envFrom, subPath), plan what a config PR really rolls out, stamp config hashes, list pods running stale config ](https://github.com/hamarshehmhmd/confroll)   |   ![Github Stars](https://img.shields.io/github/stars/hamarshehmhmd/confroll)  |
 |  83  |   Shoal  |   [ Open-source desktop app for local Kubernetes work: creates and deletes kind and k3d clusters, browses and changes resources with live logs and pod shells, keeps a manifest library, converts Docker Compose with kompose, and runs a terminal and port forwards in one window (Windows and Linux) ](https://github.com/Dangalcan/shoal)   |   ![Github Stars](https://img.shields.io/github/stars/Dangalcan/shoal)  |
 |  84  |   kadet-hub  |   [Kapitan generators and recipes for compiling Kubernetes manifests from inventory](https://kadet-hub.org/)  |   ![GitHub Stars](https://img.shields.io/github/stars/kadet-hub/registry)  |
+|  85  |   Depot  |   [ CLI that builds container images on remote BuildKit builders, with a persistent layer cache and native x86 and ARM builds ](https://github.com/depot/cli)   |   ![Github Stars](https://img.shields.io/github/stars/depot/cli)  |
 
 
 ## Alternative Tools for Development						
@@ -513,6 +518,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 54 | CloudForge Kubernetes YAML Validator | [Checks manifests for removed APIs and schema errors without cluster credentials](https://cloud4ge.com/tools/kubernetes-yaml-validator) | - |
 | 55 | YAMLer Kubernetes YAML Validator | [Checks five manifest types against versioned schemas and flags mismatched Deployment selectors in the browser](https://www.yamler.com/kubernetes-yaml-validator/) | - |
 | 56 | pq-doctor | [Read-only post-quantum readiness audit for Kubernetes, container images, hosts, cloud configs and TLS/SSH endpoints; checks negotiated hybrid ML-KEM, emits CycloneDX CBOM, remediation plans and signed attestations](https://github.com/fakiolinho/pq-doctor) | ![Github Stars](https://img.shields.io/github/stars/fakiolinho/pq-doctor) |
+| 57 | trstctl | [Issues certificates for approved cert-manager requests through a self-hosted external issuer.](https://github.com/ctlplne/trstctl) | ![Github Stars](https://img.shields.io/github/stars/ctlplne/trstctl) |
 
 
 ## Network Policies						
