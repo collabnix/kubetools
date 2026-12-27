@@ -157,6 +157,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 72 | Lynq | [Kubernetes operator that creates and updates a set of resources for each active row in a MySQL, PostgreSQL or SQLite table, and by default deletes them when the row is deactivated or removed](https://github.com/k8s-lynq/lynq) | ![Github Stars](https://img.shields.io/github/stars/k8s-lynq/lynq) |
 | 73 | Lodia | [Operator for hosted Kubernetes control planes: runs each cluster's API server, controller manager, scheduler and etcd as pods on one management cluster, from one ControlPlane object, and worker nodes anywhere join with kubeadm](https://github.com/lodia-io/lodia) | ![Github Stars](https://img.shields.io/github/stars/lodia-io/lodia) |
 | 74 | rstream Operator | [Publish a ClusterIP Service through an outbound tunnel or keep it private for authenticated rstream clients. The operator manages the tunnel agent from a custom resource.](https://github.com/rstreamlabs/rstream-operator) | ![Github Stars](https://img.shields.io/github/stars/rstreamlabs/rstream-operator) |
+| 75 | Lanternhex | [Native macOS Kubernetes client that keeps Secret values masked, hides revealed ones after 30 seconds, clears copied ones from the clipboard and refuses to overwrite a Secret that someone else changed](https://github.com/jai-bhardwaj/lanternhex) | ![Github Stars](https://img.shields.io/github/stars/jai-bhardwaj/lanternhex) |
 
 
 ## Cluster with Core CLI tools						
