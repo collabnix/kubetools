@@ -155,6 +155,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 70 | Qubit | [ Native Kubernetes and SSH desktop app for macOS, Windows and Linux, built in Rust with GPUI: 27 resource views, Helm releases and CRDs, live logs and exec into any container, plus SSH hosts, keys, SFTP and port forwarding in the same window ](https://usequbit.app) | ![Github Stars](https://img.shields.io/github/stars/loopyreviews/qubit) |
 | 71 | KSail | [ One CLI to create Kubernetes clusters on your laptop or in the cloud and deliver workloads to them with GitOps: Vanilla, K3s, Talos, vCluster or KWOK in Docker or on cloud servers, or managed EKS, GKE and AKS, with Flux or Argo CD, SOPS secrets, offline manifest checks and an MCP server for AI assistants ](https://github.com/devantler-tech/ksail) | ![Github Stars](https://img.shields.io/github/stars/devantler-tech/ksail) |
 | 72 | Lynq | [Kubernetes operator that creates and updates a set of resources for each active row in a MySQL, PostgreSQL or SQLite table, and by default deletes them when the row is deactivated or removed](https://github.com/k8s-lynq/lynq) | ![Github Stars](https://img.shields.io/github/stars/k8s-lynq/lynq) |
+| 73 | Timoneer | [Desktop client for Kubernetes on Windows (x64), closed source, in Alpha: lists pods, nodes and workloads in an abnormal state in one table, has logs, events, exec, port forwarding and YAML for each object, and names the object and the cluster before every change](https://timoneer.lumasoft.org/) | - |
 
 
 ## Cluster with Core CLI tools						
