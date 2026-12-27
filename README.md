@@ -248,6 +248,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 29 | oreondev Helm charts | [ Helm charts for production Kubernetes: SLO burn-rate alerts, blackbox SLO probes, Alertmanager routing, an OpenTelemetry Collector baseline and cost and waste alerts ](https://github.com/oreondev/helm-charts) | ![Github Stars](https://img.shields.io/github/stars/oreondev/helm-charts) |
 | 30 | NoCert Sentinel | [Adds certificates from Kubernetes TLS Secrets to your NoCert inventory for expiry alerts. Requires a NoCert account.](https://github.com/nocertio/sentinel) | ![Github Stars](https://img.shields.io/github/stars/nocertio/sentinel) |
 | 31 | RealUptime agent | [Reports Kubernetes node health from a DaemonSet to RealUptime over outbound HTTPS. Requires a RealUptime account.](https://github.com/RealUptimeHQ/realuptime-agent) | ![Github Stars](https://img.shields.io/github/stars/RealUptimeHQ/realuptime-agent) |
+| 32 | probectl | [Collects per-node network telemetry with an eBPF DaemonSet and displays it in a self-hosted console.](https://github.com/ctlplne/probectl) | ![Github Stars](https://img.shields.io/github/stars/ctlplne/probectl) |
 
 
 ## Logging and Tracing						
@@ -512,6 +513,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 54 | CloudForge Kubernetes YAML Validator | [Checks manifests for removed APIs and schema errors without cluster credentials](https://cloud4ge.com/tools/kubernetes-yaml-validator) | - |
 | 55 | YAMLer Kubernetes YAML Validator | [Checks five manifest types against versioned schemas and flags mismatched Deployment selectors in the browser](https://www.yamler.com/kubernetes-yaml-validator/) | - |
 | 56 | pq-doctor | [Read-only post-quantum readiness audit for Kubernetes, container images, hosts, cloud configs and TLS/SSH endpoints; checks negotiated hybrid ML-KEM, emits CycloneDX CBOM, remediation plans and signed attestations](https://github.com/fakiolinho/pq-doctor) | ![Github Stars](https://img.shields.io/github/stars/fakiolinho/pq-doctor) |
+| 57 | trstctl | [Issues certificates for approved cert-manager requests through a self-hosted external issuer.](https://github.com/ctlplne/trstctl) | ![Github Stars](https://img.shields.io/github/stars/ctlplne/trstctl) |
 
 
 ## Network Policies						
