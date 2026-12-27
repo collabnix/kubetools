@@ -325,7 +325,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |	13	|	mirrord  	|	[	Run your local process in the context of your cloud cluster](https://github.com/metalbear-co/mirrord)	|	![Github Stars](https://img.shields.io/github/stars/metalbear-co/mirrord)	|
 |	14	|	Aptakube  	|	[	A modern, lightweight and multi-cluster desktop client for Kubernetes](https://aptakube.com)	|	-	|
 |	15	|	Kubes  	|	[	Kubernetes App Deploy Tool: build docker image, compile Kubernetes YAML files, and apply them](https://github.com/boltops-tools/kubes)	|	![Github Stars](https://img.shields.io/github/stars/boltops-tools/kubes)	|
-|	16	|	Kaniko  	|	[	 Build Container Images In Kubernetes](https://github.com/GoogleContainerTools/kaniko)	|	![Github Stars](https://img.shields.io/github/stars/GoogleContainerTools/kaniko)	|
+|	16	|	Kaniko  	|	[	 Build Container Images In Kubernetes (maintained fork, the original repository is archived)](https://github.com/chainguard-forks/kaniko)	|	![Github Stars](https://img.shields.io/github/stars/chainguard-forks/kaniko)	|
 |	17	|	Python client for kuberenetes  	|	[	 Official Python client library for kubernetes](https://github.com/kubernetes-client/python)	    |	![Github Stars](https://img.shields.io/github/stars/kubernetes-client/python)	|
 |	18	|	eclipse che IDE for k8s	|	[	 The Kubernetes-Native IDE for Developer Teams](https://github.com/eclipse/che)	    |	![Github Stars](https://img.shields.io/github/stars/eclipse/che)	|
 |	19	|	Kubebuilder	|	[	SDK for building Kubernetes APIs using CRDs](https://github.com/kubernetes-sigs/kubebuilder)	    |	![Github Stars](https://img.shields.io/github/stars/kubernetes-sigs/kubebuilder)	|
@@ -394,6 +394,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |  82  |   confroll  |   [ Find workloads that won't pick up ConfigMap/Secret changes (env, envFrom, subPath), plan what a config PR really rolls out, stamp config hashes, list pods running stale config ](https://github.com/hamarshehmhmd/confroll)   |   ![Github Stars](https://img.shields.io/github/stars/hamarshehmhmd/confroll)  |
 |  83  |   Shoal  |   [ Open-source desktop app for local Kubernetes work: creates and deletes kind and k3d clusters, browses and changes resources with live logs and pod shells, keeps a manifest library, converts Docker Compose with kompose, and runs a terminal and port forwards in one window (Windows and Linux) ](https://github.com/Dangalcan/shoal)   |   ![Github Stars](https://img.shields.io/github/stars/Dangalcan/shoal)  |
 |  84  |   kadet-hub  |   [Kapitan generators and recipes for compiling Kubernetes manifests from inventory](https://kadet-hub.org/)  |   ![GitHub Stars](https://img.shields.io/github/stars/kadet-hub/registry)  |
+|  85  |   Depot  |   [ CLI that builds container images on remote BuildKit builders, with a persistent layer cache and native x86 and ARM builds ](https://github.com/depot/cli)   |   ![Github Stars](https://img.shields.io/github/stars/depot/cli)  |
 
 
 ## Alternative Tools for Development						
