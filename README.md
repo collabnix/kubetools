@@ -400,6 +400,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 |  83  |   Shoal  |   [ Open-source desktop app for local Kubernetes work: creates and deletes kind and k3d clusters, browses and changes resources with live logs and pod shells, keeps a manifest library, converts Docker Compose with kompose, and runs a terminal and port forwards in one window (Windows and Linux) ](https://github.com/Dangalcan/shoal)   |   ![Github Stars](https://img.shields.io/github/stars/Dangalcan/shoal)  |
 |  84  |   kadet-hub  |   [Kapitan generators and recipes for compiling Kubernetes manifests from inventory](https://kadet-hub.org/)  |   ![GitHub Stars](https://img.shields.io/github/stars/kadet-hub/registry)  |
 |  85  |   Depot  |   [ CLI that builds container images on remote BuildKit builders, with a persistent layer cache and native x86 and ARM builds ](https://github.com/depot/cli)   |   ![Github Stars](https://img.shields.io/github/stars/depot/cli)  |
+|  86  |   Kubedog Desktop  |   [Kubernetes desktop client for macOS, Windows and Linux that compares pod logs and diagnoses workloads across clusters](https://github.com/pezzking/kubedog)  |   ![GitHub Stars](https://img.shields.io/github/stars/pezzking/kubedog)  |
 
 
 ## Alternative Tools for Development						
