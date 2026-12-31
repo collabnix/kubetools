@@ -160,6 +160,7 @@ Have Questions? Join us over [Slack](https://launchpass.com/collabnix) and get c
 | 75 | Lanternhex | [Native macOS Kubernetes client that keeps Secret values masked, hides revealed ones after 30 seconds, clears copied ones from the clipboard and refuses to overwrite a Secret that someone else changed](https://github.com/jai-bhardwaj/lanternhex) | ![Github Stars](https://img.shields.io/github/stars/jai-bhardwaj/lanternhex) |
 | 76 | Timoneer | [Desktop client for Kubernetes on Windows (x64), closed source, in Alpha: lists pods, nodes and workloads in an abnormal state in one table, has logs, events, exec, port forwarding and YAML for each object, and names the object and the cluster before every change](https://timoneer.lumasoft.org/) | - |
 | 77 |	k100s | [ Free, open-source desktop Kubernetes app for switching contexts and namespaces, viewing pods, streaming logs, and opening pod shells ](https://github.com/AndrewVos/k100s) | ![Github Stars](https://img.shields.io/github/stars/AndrewVos/k100s) |
+| 78 | Shipshape | [Checks manifests and rendered Helm charts for what a Kubernetes upgrade will break: removed API versions, and fields and values that newer API servers refuse. Command line, GitHub Action and a free check in the browser](https://github.com/20041540MichaelKelly/shipshape) | ![Github Stars](https://img.shields.io/github/stars/20041540MichaelKelly/shipshape) |
 
 
 ## Cluster with Core CLI tools						
